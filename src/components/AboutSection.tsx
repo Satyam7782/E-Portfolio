@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import { Code2, Palette, Rocket } from "lucide-react";
-import profileImg from "@/assets/profile1.jpg";
 
 const highlights = [
   { icon: Code2, title: "Clean Code", desc: "Writing maintainable, scalable solutions" },
@@ -22,26 +21,7 @@ const AboutSection = () => (
         <h2 className="font-display text-4xl md:text-5xl font-bold">About Me</h2>
       </motion.div>
 
-      <div className="grid lg:grid-cols-2 gap-16 items-center">
-        <motion.div
-          initial={{ opacity: 0, x: -40 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="flex justify-center"
-        >
-          <div className="relative">
-            <div className="absolute -inset-1 bg-gradient-to-br from-neon-purple to-accent rounded-2xl blur-lg opacity-40" />
-            <img
-              src={profileImg}
-              alt="Satyam Kumar - Full Stack Developer"
-              width={400}
-              height={400}
-              className="relative rounded-2xl w-80 h-80 object-cover border-2 border-glass-border"
-            />
-          </div>
-        </motion.div>
-
+      <div className="max-w-2xl mx-auto">
         <motion.div
           initial={{ opacity: 0, x: 40 }}
           whileInView={{ opacity: 1, x: 0 }}

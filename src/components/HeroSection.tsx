@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowDown, ExternalLink, Mail } from "lucide-react";
+import ProfileImage from "../assets/Profile.jpg";
 
 const roles = ["Full Stack Developer", "UI/UX Enthusiast", "Problem Solver", "Tech Explorer"];
 
@@ -73,6 +74,22 @@ const HeroSection = () => {
               Contact Me
             </a>
           </div>
+
+          <motion.div
+            initial={{ opacity: 0, scale: 0.8 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ delay: 0.8, duration: 0.6 }}
+            className="mt-12 flex justify-center"
+          >
+            <div className="relative w-64 h-64 md:w-80 md:h-80">
+              <div className="absolute inset-0 bg-gradient-to-r from-neon-purple to-accent rounded-2xl blur-2xl opacity-30 animate-pulse" />
+              <img
+                src={ProfileImage}
+                alt="Profile"
+                className="relative w-full h-full object-cover rounded-2xl shadow-2xl border-2 border-accent/20"
+              />
+            </div>
+          </motion.div>
         </motion.div>
 
         <motion.div
